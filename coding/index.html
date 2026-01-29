@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Auth UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- LOGIN -->
+    <div id="login">
+      <h2>Login</h2>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" placeholder="Enter password">
+      </div>
+      <button>Login</button>
+      <div class="links">
+        <a onclick="showRegister()">Create account</a> |
+        <a onclick="showForgot()">Forgot password?</a>
+      </div>
+    </div>
+
+    <!-- REGISTER -->
+    <div id="register" class="hidden">
+      <h2>Register</h2>
+      <div class="input-group">
+        <label>Name</label>
+        <input type="text" placeholder="Your name">
+      </div>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Your email">
+      </div>
+      <div class="input-group">
+        <label>Password</label>
+        <input type="password" placeholder="Create password">
+      </div>
+      <button>Register</button>
+      <div class="links">
+        <a onclick="showLogin()">Already have an account?</a>
+      </div>
+    </div>
+
+    <!-- FORGOT PASSWORD -->
+    <div id="forgot" class="hidden">
+      <h2>Forgot Password</h2>
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+      </div>
+      <button>Reset Password</button>
+      <div class="links">
+        <a onclick="showLogin()">Back to login</a>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
